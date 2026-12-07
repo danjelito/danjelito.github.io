@@ -10,14 +10,22 @@ layout: null
   {% endcomment %}
   {% assign collections = site.collections | where_exp: 'collection', 'collection.output != false' %}
   {% for collection in collections %}
-    {% assign docs = collection.docs | where_exp: 'doc', 'doc.sitemap != false' | where_exp: 'doc', 'doc.date == nil or doc.date <= site.time' %}
+    {% assign docs = collection.docs | where_exp: 'doc', 'doc.sitemap != false' %}
     {% for doc in docs %}
+      {% comment %}
+        A document dated in the future is not written when site.future is false,
+        so listing it here produced 404s. The date test is an ordinary condition
+        below, because Jekyll 3.10, which GitHub Pages runs, cannot parse `or`
+        inside where_exp.
+      {% endcomment %}
+      {% if doc.date == nil or doc.date <= site.time %}
       <url>
         <loc>{{ doc.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
         {% if doc.last_modified_at or doc.date %}
           <lastmod>{{ doc.last_modified_at | default: doc.date | date_to_xmlschema }}</lastmod>
         {% endif %}
       </url>
+      {% endif %}
     {% endfor %}
   {% endfor %}
 
