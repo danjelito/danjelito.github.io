@@ -9,7 +9,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img
+<img width="871" height="884"
   src="{{ '/images/projects/regression-to-the-mean/scatter_regression.png' | relative_url }}"
   alt="Scatter of standardized previous score versus standardized exam score with the regression line much shallower than the diagonal"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -76,7 +76,7 @@ So a student who scored 100 previously is expected to score 67.2 + 0.047 × 25 =
 
 The full 50-point range of previous scores collapses to a 2.4-point range of expected exam scores. That's regression to the mean, computed directly from the data.
 
-<img
+<img width="1183" height="734"
   src="{{ '/images/projects/regression-to-the-mean/decile_collapse.png' | relative_url }}"
   alt="Paired bars showing the 45-point gap in mean previous scores across deciles collapsing to a 2-point gap in mean exam scores"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

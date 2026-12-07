@@ -8,7 +8,7 @@ tags:
   - Sci-Fi
 ---
 
-<img 
+<img width="795" height="1200" 
   src="{{ '/images/blog_posts/book-project-hail-mary.png' | relative_url }}" 
   alt="Project Hail Mary" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

@@ -8,7 +8,7 @@ tags:
   - Horror
 ---
 
-<img 
+<img width="409" height="631" 
   src="{{ '/images/blog_posts/book-between-two-fires.png' | relative_url }}" 
   alt="Between Two Fires" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

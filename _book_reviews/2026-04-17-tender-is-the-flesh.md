@@ -8,7 +8,7 @@ tags:
   - Horror
 ---
 
-<img 
+<img width="985" height="1500" 
   src="{{ '/images/blog_posts/book-tender-is-the-flesh.jpg' | relative_url }}" 
   alt="Tender Is the Flesh" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

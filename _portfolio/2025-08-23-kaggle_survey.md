@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img 
+<img width="600" height="403" 
   src="{{ '/images/projects/ml_adoption.png' | relative_url }}" 
   alt="Kaggle survey result" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

@@ -23,7 +23,7 @@ And let me tell you folks: it is bad for us Indonesians. Like, **really bad**. H
 
 ## Pay gaps between officials and workers
 
-<img 
+<img width="600" height="321" 
   src="{{ '/images/blog_posts/salary-and-corruption-1.png' | relative_url }}" 
   alt="Salary and Corruption" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
@@ -33,13 +33,13 @@ A public official in Indonesia earns about $6,390 per month, while the minimum w
 
 ## Relative pay gaps between officials and workers
 
-<img 
+<img width="600" height="321" 
   src="{{ '/images/blog_posts/salary-and-corruption-2.png' | relative_url }}" 
   alt="Salary and Corruption" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
 />  
 
-<img 
+<img width="600" height="321" 
   src="{{ '/images/blog_posts/salary-and-corruption-3.png' | relative_url }}" 
   alt="Salary and Corruption" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
@@ -51,7 +51,7 @@ This means that in some countries, public officials’ income is much closer to 
 
 ## Pay gaps and corruption
 
-<img 
+<img width="600" height="321" 
   src="{{ '/images/blog_posts/salary-and-corruption-4.png' | relative_url }}" 
   alt="Salary and Corruption" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

@@ -16,7 +16,7 @@ But here is what rarely comes up in the conversation: traffic is not the actual 
 
 ## Jobs cluster in a few districts, but people live everywhere else
 
-<img
+<img width="1200" height="739"
   src="{{ '/images/projects/spatial-mismatch/where-do-people-live-and-where-are-businesses-concentrated.png' | relative_url }}"
   alt="Where people live and where businesses are concentrated"
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
@@ -30,7 +30,7 @@ The pattern is consistent: a small number of central districts hold most of the 
 
 ## People did not choose to live far from their jobs
 
-<img
+<img width="1240" height="1184"
   src="{{ '/images/projects/spatial-mismatch/why-do-people-move-to-jabodetabek.png' | relative_url }}"
   alt="Why people move to Jabodetabek"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -44,7 +44,7 @@ This is the core of the spatial mismatch problem. It is not a failure of persona
 
 ## The result: entire cities commuting into one corridor
 
-<img
+<img width="1240" height="1156"
   src="{{ '/images/projects/spatial-mismatch/where-do-people-commute.png' | relative_url }}"
   alt="Where people commute to"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -56,7 +56,7 @@ When homes and jobs are separated at this scale, the daily movement of people be
 
 ## The distances involved are not short
 
-<img
+<img width="1240" height="2016"
   src="{{ '/images/projects/spatial-mismatch/how-far-do-people-commute.png' | relative_url }}"
   alt="How far people commute"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -66,13 +66,13 @@ Kab Bogor has **93,941 commuters traveling 50 kilometers or more each way**. Thi
 
 ## Almost everyone drives
 
-<img
+<img width="1240" height="1150"
   src="{{ '/images/projects/spatial-mismatch/what-transport-modes-do-people-use.png' | relative_url }}"
   alt="What transport modes people use"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
 />
 
-<img
+<img width="1240" height="1100"
   src="{{ '/images/projects/spatial-mismatch/how-many-transport-modes-do-people-use.png' | relative_url }}"
   alt="How many transport modes people use"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -84,7 +84,7 @@ The reason is straightforward. When your commute is 30 or 50 kilometers and cros
 
 ## They all leave at the same hour
 
-<img
+<img width="1840" height="1090"
   src="{{ '/images/projects/spatial-mismatch/when-do-people-start-commuting.png' | relative_url }}"
   alt="When people start commuting"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -96,7 +96,7 @@ When jobs concentrate in the same districts and hundreds of thousands of workers
 
 ## These commutes eat the whole day
 
-<img
+<img width="1840" height="1054"
   src="{{ '/images/projects/spatial-mismatch/when-do-people-arrive-home.png' | relative_url }}"
   alt="When people arrive home"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -108,7 +108,7 @@ This is what a 20 or 30-kilometer commute looks like when roads are saturated an
 
 ## And commuters feel it
 
-<img
+<img width="1240" height="1148"
   src="{{ '/images/projects/spatial-mismatch/do-commuters-feel-stressed.png' | relative_url }}"
   alt="Do commuters feel stressed"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

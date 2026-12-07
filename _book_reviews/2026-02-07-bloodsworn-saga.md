@@ -8,7 +8,7 @@ tags:
   - Fantasy
 ---
 
-<img 
+<img width="1200" height="1198" 
   src="{{ '/images/blog_posts/book-bloodsworn-saga.png' | relative_url }}" 
   alt="Bloodsworn Saga" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

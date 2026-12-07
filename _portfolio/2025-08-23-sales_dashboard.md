@@ -9,7 +9,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img 
+<img width="600" height="479" 
   src="{{ '/images/projects/dashboard_supermarket_2.png' | relative_url }}" 
   alt="Supermarket sales dashboard" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

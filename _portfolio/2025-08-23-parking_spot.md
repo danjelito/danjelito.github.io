@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: true
 ---
-<img 
+<img width="600" height="379" 
   src="{{ '/images/projects/parking.png' | relative_url }}" 
   alt="Parking spot detection" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

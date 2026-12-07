@@ -8,7 +8,7 @@ tags:
   - Mystery
 ---
 
-<img 
+<img width="663" height="1000" 
   src="{{ '/images/blog_posts/book-blood-over-bright-haven.png' | relative_url }}" 
   alt="Blood Over Bright Haven" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

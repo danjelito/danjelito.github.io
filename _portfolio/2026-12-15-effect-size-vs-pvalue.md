@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img
+<img width="1335" height="734"
   src="{{ '/images/projects/effect-size-vs-pvalue/pvalue_vs_n.png' | relative_url }}"
   alt="Log-log chart of p-value versus sample size showing the p-value collapsing below 0.05 and continuing toward zero as sample size grows"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -61,7 +61,7 @@ What happens:
 
 The effect never changed. The true effect was d = 0.02 the whole time, and the estimate stays around 0.02 at every n. What changed was the CI width. At n = 50, the 95% CI is roughly d ∈ [-0.38, +0.42]. At n = 200,000, it's roughly d ∈ [+0.018, +0.022]. The CI shrank, the p-value collapsed, and the effect stayed exactly where it was.
 
-<img
+<img width="1334" height="734"
   src="{{ '/images/projects/effect-size-vs-pvalue/effect_vs_n.png' | relative_url }}"
   alt="Effect size estimate with 95 percent confidence interval versus sample size, showing the estimate stable at 0.02 while the CI shrinks"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

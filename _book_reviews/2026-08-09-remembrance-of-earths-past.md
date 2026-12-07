@@ -8,7 +8,7 @@ tags:
   - Sci-Fi
 ---
 
-<img 
+<img width="860" height="431" 
   src="{{ '/images/blog_posts/book-remembrance-of-earths-past.png' | relative_url }}" 
   alt="Remembrance of Earth's Past" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

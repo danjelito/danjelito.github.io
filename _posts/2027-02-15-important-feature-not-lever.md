@@ -11,7 +11,7 @@ tags:
   - Decision Making
 ---
 
-<img
+<img width="1330" height="734"
   src="{{ '/images/blog_posts/feature-importance-vs-lever.png' | relative_url }}"
   alt="Horizontal bar chart comparing model feature importance with feature actionability for six churn model features"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

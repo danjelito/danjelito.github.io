@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img 
+<img width="600" height="447" 
   src="{{ '/images/projects/exercise-tracker.png' | relative_url }}" 
   alt="Exercise tracker" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

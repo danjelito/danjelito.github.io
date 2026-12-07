@@ -9,7 +9,7 @@ tags:
   - Fantasy
 ---
 
-<img 
+<img width="700" height="1053" 
   src="{{ '/images/blog_posts/book-empire-of-silence.png' | relative_url }}" 
   alt="Empire of Silence" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

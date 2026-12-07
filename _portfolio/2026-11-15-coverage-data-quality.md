@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img
+<img width="1330" height="734"
   src="{{ '/images/projects/coverage-data-quality/field_completeness.png' | relative_url }}"
   alt="Horizontal bar chart of per-field completeness for a 128,348-row Steam games catalog, with most fields below 10 percent"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -80,7 +80,7 @@ After cleaning, here's the honest picture:
 
 Any analysis using `esrb_rating` is an analysis of those 5% of games, not of the 128,348. The other 95% are missing not because of bad data engineering, but because most Steam games are simply never rated by the ESRB.
 
-<img
+<img width="1181" height="734"
   src="{{ '/images/projects/coverage-data-quality/fields_per_game.png' | relative_url }}"
   alt="Bar chart of how many metadata fields each game has, with 8.9 percent of games having zero fields and only 4.3 percent having three or more"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

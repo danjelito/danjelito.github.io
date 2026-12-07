@@ -11,7 +11,7 @@ tags:
   - Sentiment Analysis
 ---
 
-<img 
+<img width="600" height="341" 
   src="{{ '/images/blog_posts/shap.png' | relative_url }}" 
   alt="SHAP analysis" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

@@ -9,7 +9,7 @@ tags:
   - Military
 ---
 
-<img 
+<img width="813" height="1200" 
   src="{{ '/images/blog_posts/book-the-sword-of-kaigen.jpg' | relative_url }}" 
   alt="The Sword of Kaigen" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

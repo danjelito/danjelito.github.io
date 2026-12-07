@@ -11,7 +11,7 @@ tags:
   - Decision Making
 ---
 
-<img
+<img width="1635" height="735"
   src="{{ '/images/blog_posts/dashboard-decision-flow.png' | relative_url }}"
   alt="Five-stage flow diagram from data to metric to insight to decision to action"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

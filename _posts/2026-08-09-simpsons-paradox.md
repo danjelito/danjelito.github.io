@@ -10,7 +10,7 @@ tags:
   - Statistics
 ---
 
-<img 
+<img width="1200" height="800" 
   src="{{ '/images/blog_posts/simpson_1.png' | relative_url }}" 
   alt="Simpson's Paradox slope chart" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
