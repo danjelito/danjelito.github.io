@@ -18,7 +18,7 @@ Repo overview and local setup live in `README.md`; this file only covers what's 
 - `_site/` and `Gemfile.lock` are gitignored — never commit them. GitHub Pages builds `_site/` on push.
 - `future: false` is set, so a post or portfolio item dated in the future is **not** published and its URL 404s until that date. `TODO.md` relies on this to hold back the M2–M10 posts. If you add an item and cannot find it on the site, check its date before anything else.
 - `sitemap.xml` is overridden in the repo root to apply the same future-date rule; `jekyll-sitemap`'s own template lists future documents, which produced 404s in the sitemap.
-- GitHub Pages builds with **Jekyll 3.10 / Liquid 4.0.4**; a local `jekyll build` on a newer gem can pass while the Pages build fails. Fragile spots: `where_exp` accepts only one comparison (no `or`), and an `{% assign %}` must stay on one line. `.github/workflows/build.yml` builds with the same Pages container on every push.
+- GitHub Pages builds with **Jekyll 3.10 / Liquid 4.0.4**; a local `jekyll build` on a newer gem can pass while the Pages build fails. The trap here: `where_exp` takes a single comparison, so `x == nil or y <= z` raises a Liquid syntax error. Put the extra test in an ordinary `if`. `.github/workflows/build.yml` builds with the same container GitHub Pages uses on every push, so a broken template fails there instead of on the live site.
 - GitHub Pages safe mode restricts plugins — keep `_config.yml` `whitelist:` in sync with `plugins:`.
 
 ## Content conventions
