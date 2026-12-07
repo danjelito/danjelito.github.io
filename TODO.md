@@ -36,7 +36,8 @@ Existing post conventions:
     - ...
   ---
   ```
-- Image embed pattern: `<img src="{{ '/images/...' | relative_url }}" alt="..." style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;" />`
+- Image embed pattern: `<img width="W" height="H" src="{{ '/images/...' | relative_url }}" alt="..." style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;" />`
+  `W` and `H` are the real pixel size of the file (`magick identify -format "%w %h" <file>`). Always set them: without them the page shifts as each image loads.
 
 All charts listed below are ALREADY GENERATED and committed under `images/projects/{slug}/` and `images/blog_posts/`. The implementer does not need to regenerate them unless adding new ones.
 

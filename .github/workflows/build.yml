@@ -1,0 +1,59 @@
+name: Build check
+
+# GitHub Pages builds this site with Jekyll 3.10 and Liquid 4.0.4. A local
+# Jekyll 4 build can pass while the Pages build fails, so this job runs the
+# same container GitHub Pages uses and stops a broken push reaching the site.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build with Jekyll
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build the site with the GitHub Pages image
+        run: |
+          docker run --rm \
+            --workdir /github/workspace \
+            -v "${{ github.workspace }}:/github/workspace" \
+            -e INPUT_SOURCE=. \
+            -e INPUT_DESTINATION=./_site \
+            -e INPUT_FUTURE=false \
+            -e INPUT_VERBOSE=true \
+            -e INPUT_TOKEN="${{ github.token }}" \
+            ghcr.io/actions/jekyll-build-pages:v1.0.13
+
+      - name: Check the output
+        run: |
+          set -eu
+          test -f _site/index.html || { echo "no index.html in the build"; exit 1; }
+          test -f _site/sitemap.xml || { echo "no sitemap.xml in the build"; exit 1; }
+
+          # Internal docs must never be published.
+          for f in TODO.md AGENTS.md docker-compose.yaml; do
+            if [ -e "_site/$f" ]; then echo "published internal file: $f"; exit 1; fi
+          done
+
+          # Every sitemap URL must exist in the build.
+          missing=0
+          for url in $(grep -o '<loc>[^<]*</loc>' _site/sitemap.xml | sed 's|</\?loc>||g'); do
+            path="${url#https://danjelito.github.io}"
+            [ -z "$path" ] && continue
+            target="_site${path}"
+            if [ ! -e "$target" ] && [ ! -e "${target%/}/index.html" ] && [ ! -e "${target}/index.html" ]; then
+              echo "sitemap lists a missing page: $path"
+              missing=$((missing + 1))
+            fi
+          done
+          [ "$missing" -eq 0 ] || exit 1
+          echo "sitemap and output checks passed"
