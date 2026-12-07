@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img
+<img width="1934" height="734"
   src="{{ '/images/projects/calibration/calibration_curve.png' | relative_url }}"
   alt="Two-panel chart: a reliability diagram for logistic regression, gradient boosting, and random forest, and a histogram of their predicted probabilities"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

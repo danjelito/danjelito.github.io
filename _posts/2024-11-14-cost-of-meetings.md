@@ -11,7 +11,7 @@ tags:
   - Meetings
 ---
 
-<img 
+<img width="600" height="383" 
   src="{{ '/images/blog_posts/meeting_1.png' | relative_url }}" 
   alt="Meeting 1" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
@@ -29,7 +29,7 @@ Suddenly, that great feeling was gone.
 
 To put that into perspective, if we work about 220 days a year (counting holidays and leave), that adds up to roughly 572 hours spent in meetings annually. That’s 24 full days—more than our annual leave! 
 
-<img 
+<img width="600" height="746" 
   src="{{ '/images/blog_posts/meeting_2.png' | relative_url }}" 
   alt="Meeting 2" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

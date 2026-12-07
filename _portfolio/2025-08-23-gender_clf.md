@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img 
+<img width="600" height="295" 
   src="{{ '/images/projects/shap.png' | relative_url }}" 
   alt="SHAP" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

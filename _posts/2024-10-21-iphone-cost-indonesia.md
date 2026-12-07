@@ -11,7 +11,7 @@ tags:
   - Technology
 ---
 
-<img 
+<img width="600" height="690" 
   src="{{ '/images/blog_posts/iphone.png' | relative_url }}" 
   alt="iPhone price" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

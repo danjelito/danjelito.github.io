@@ -11,7 +11,7 @@ tags:
   - Analytics
 ---
 
-<img
+<img width="1484" height="1039"
   src="{{ '/images/blog_posts/llm-task-reliability.png' | relative_url }}"
   alt="Two-dimensional quadrant chart plotting common analytics tasks by input structure and output definition, colored by LLM reliability"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

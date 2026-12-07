@@ -11,7 +11,7 @@ tags:
   - Analytics Engineering
 ---
 
-<img
+<img width="1333" height="733"
   src="{{ '/images/blog_posts/join-fanout-bias.png' | relative_url }}"
   alt="Two-bar chart comparing the true per-customer average revenue with the average revenue computed over a joined table, showing a 28.5 percent inflation"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

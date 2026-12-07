@@ -8,7 +8,7 @@ tags:
   - Dystopia
 ---
 
-<img 
+<img width="786" height="1200" 
   src="{{ '/images/blog_posts/book-chain-gang-all-stars.png' | relative_url }}" 
   alt="Chain-Gang All-Stars" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

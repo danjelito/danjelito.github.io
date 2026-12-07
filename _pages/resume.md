@@ -2,6 +2,8 @@
 layout: archive
 narrow: true
 permalink: /resume/
+seo_title: "Résumé"
+description: "Business Intelligence Lead in Jakarta with six years in analytics, machine learning, and business transformation."
 ---
 
 <div class="resume" markdown="1">

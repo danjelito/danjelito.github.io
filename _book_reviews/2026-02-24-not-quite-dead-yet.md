@@ -8,7 +8,7 @@ tags:
   - Mystery
 ---
 
-<img 
+<img width="329" height="500" 
   src="{{ '/images/blog_posts/book-not-quite-dead-yet.png' | relative_url }}" 
   alt="Not Quite Dead Yet" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

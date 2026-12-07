@@ -8,7 +8,7 @@ tags:
   - Sci-Fi
 ---
 
-<img 
+<img width="316" height="475" 
   src="{{ '/images/blog_posts/book-the-three-body-problem.jpg' | relative_url }}" 
   alt="The Three-Body Problem" 
   style="max-height: 600px; display: block; margin: 1em 0;" 
@@ -30,4 +30,4 @@ This is the biggest question I took away from the book: if we were to discover t
 
 5/5
 
-_Read my review of the full trilogy: [Remembrance of Earth's Past](/book-reviews/2026-08-09-book-remembrance-of-earths-past/)_
+_Read my review of the full trilogy: [Remembrance of Earth's Past](/book-reviews/2026-08-09-remembrance-of-earths-past/)_

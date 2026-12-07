@@ -8,7 +8,7 @@ tags:
   - Thriller
 ---
 
-<img 
+<img width="789" height="1200" 
   src="{{ '/images/blog_posts/book-all-the-sinners-bleed.png' | relative_url }}" 
   alt="All the Sinners Bleed" 
   style="max-height: 600px; display: block; margin: 1em 0;" 

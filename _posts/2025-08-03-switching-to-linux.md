@@ -9,7 +9,7 @@ tags:
   - Linux
 ---
 
-<img 
+<img width="600" height="338" 
   src="{{ '/images/blog_posts/fedora.png' | relative_url }}" 
   alt="Fedora" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 
@@ -27,7 +27,7 @@ And I was shocked.
 
 The desktop looked clean. There was a bar at the top, a dock on the left, and a beautiful purple wallpaper. I always thought Linux was some scary terminal-only thing. But this? This was beautiful.
 
-<img 
+<img width="600" height="310" 
   src="{{ '/images/blog_posts/ubuntu.png' | relative_url }}" 
   alt="Ubuntu" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img
+<img width="1933" height="1363"
   src="{{ '/images/projects/dataset-is-lying/diagnostic_panels.png' | relative_url }}"
   alt="Four-panel diagnostic chart of a recent-movies dataset showing 100 percent profitability, ratings floored at 6.0, vote counts floored at 7,000, and 100 percent English-language US productions"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -82,7 +82,7 @@ The signatures of these filters are in the corners:
 
 Each of these is a missing-population problem, not a missing-value problem. The rows are clean. The dataset is biased.
 
-<img
+<img width="1184" height="734"
   src="{{ '/images/projects/dataset-is-lying/budget_boxoffice.png' | relative_url }}"
   alt="Log-log scatter of budget versus box office with a tight linear fit"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

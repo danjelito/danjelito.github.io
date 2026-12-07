@@ -26,7 +26,7 @@ The data comes from five places: GA4, a CRM, another tracker sheet, an ads platf
 
 We built a Python script to retrieve all 13 metrics and update the sheet. It also saves a screenshot of each metric's source, so we can trace any number back to where it came from without having to reproduce the entire process.
 
-<img
+<img width="1227" height="852"
   src="{{ '/images/projects/daily-report-automation/data-sources.png' | relative_url }}"
   alt="The AI agent driving the user's live Chromium browser session to read data from the source systems"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -36,7 +36,7 @@ Some sources provide clean APIs. Others are only accessible through a logged-in 
 
 This approach avoids setting up new OAuth connections or requesting additional admin access. The screenshots also provide an audit trail for the numbers we collect.
 
-<img
+<img width="1669" height="1000"
   src="{{ '/images/projects/daily-report-automation/playbook.png' | relative_url }}"
   alt="Playbook document listing the architecture decisions and their rationale"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"
@@ -100,7 +100,7 @@ We first ran it against a test tab and compared every cell with the manual repor
 
 After fixing two actual bugs, 20 differences remained. These could all be traced to three genuine gaps in our metric definitions, including the unexplained SQL adjustment.
 
-<img
+<img width="1669" height="1000"
   src="{{ '/images/projects/daily-report-automation/report-scaffold.png' | relative_url }}"
   alt="report.py source showing the double-run guard that refuses to write a date that already exists"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

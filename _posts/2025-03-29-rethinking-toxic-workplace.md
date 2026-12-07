@@ -11,7 +11,7 @@ tags:
   - Professional Growth
 ---
 
-<img 
+<img width="600" height="424" 
   src="{{ '/images/blog_posts/toxic.png' | relative_url }}" 
   alt="Toxic Workplace" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

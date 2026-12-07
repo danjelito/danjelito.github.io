@@ -47,7 +47,7 @@ Model A gets 9,500 out of 10,000 right. That is 95% accuracy. Every single fraud
 
 Model B only gets 9,600 out of 10,000 right. That is 96% accuracy, barely better than Model A.
 
-<img
+<img width="1024" height="687"
   src="{{ '/images/projects/accuracy-trap/confusion-matrices.png' | relative_url }}"
   alt="Confusion matrices for Model A and Model B"
   style="width: 100%; max-width: 700px; height: auto; display: block; margin: 1em 0;"

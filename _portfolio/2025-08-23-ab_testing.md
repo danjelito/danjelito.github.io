@@ -10,7 +10,7 @@ tools:
 collection: portfolio
 featured: false
 ---
-<img 
+<img width="600" height="402" 
   src="{{ '/images/projects/ab_testing.png' | relative_url }}" 
   alt="AB testing" 
   style="width: 100%; max-width: 600px; height: auto; display: block; margin: 1em 0;" 

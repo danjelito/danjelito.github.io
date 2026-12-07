@@ -8,7 +8,7 @@ tags:
   - Sci-Fi
 ---
 
-<img 
+<img width="724" height="1200" 
   src="{{ '/images/blog_posts/book-the-fall-of-hyperion.jpg' | relative_url }}" 
   alt="The Fall of Hyperion" 
   style="max-height: 600px; display: block; margin: 1em 0;" 
