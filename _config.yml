@@ -127,9 +127,13 @@ exclude:
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
+  - AGENTS.md
   - assets/js/_main.js
+  - backup
+  - docker-compose.yaml
   - Dockerfile
   - Gemfile
+  - TODO.md
   - LICENSE
   - local
   - log

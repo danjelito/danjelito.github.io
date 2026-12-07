@@ -135,6 +135,11 @@ table {
   border-collapse: collapse;
   margin: var(--space-5) 0;
   font-size: var(--text-sm);
+  /* Wide tables scroll inside their own box instead of scrolling the page. */
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 th,
