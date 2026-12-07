@@ -22,16 +22,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build the site with the GitHub Pages image
-        run: |
-          docker run --rm \
-            --workdir /github/workspace \
-            -v "${{ github.workspace }}:/github/workspace" \
-            -e INPUT_SOURCE=. \
-            -e INPUT_DESTINATION=./_site \
-            -e INPUT_FUTURE=false \
-            -e INPUT_VERBOSE=true \
-            -e INPUT_TOKEN="${{ github.token }}" \
-            ghcr.io/actions/jekyll-build-pages:v1.0.13
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+          future: false
+          verbose: true
+          token: ${{ github.token }}
 
       - name: Check the output
         run: |
