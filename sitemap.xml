@@ -32,17 +32,4 @@ layout: null
       {% endif %}
     </url>
   {% endfor %}
-
-  {% comment %}
-    Match jekyll-sitemap: only HTML/XHTML and PDF static files, not every asset.
-  {% endcomment %}
-  {% assign static_files = site.static_files
-    | where_exp: 'file', 'file.extname == ".html" or file.extname == ".htm" or file.extname == ".xhtml" or file.extname == ".pdf"'
-    | where_exp: 'file', 'file.name != "404.html"' %}
-  {% for file in static_files %}
-    <url>
-      <loc>{{ file.path | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
-      <lastmod>{{ file.modified_time | date_to_xmlschema }}</lastmod>
-    </url>
-  {% endfor %}
 </urlset>
