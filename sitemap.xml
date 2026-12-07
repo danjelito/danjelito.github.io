@@ -10,9 +10,7 @@ layout: null
   {% endcomment %}
   {% assign collections = site.collections | where_exp: 'collection', 'collection.output != false' %}
   {% for collection in collections %}
-    {% assign docs = collection.docs
-      | where_exp: 'doc', 'doc.sitemap != false'
-      | where_exp: 'doc', 'doc.date == nil or doc.date <= site.time' %}
+    {% assign docs = collection.docs | where_exp: 'doc', 'doc.sitemap != false' | where_exp: 'doc', 'doc.date == nil or doc.date <= site.time' %}
     {% for doc in docs %}
       <url>
         <loc>{{ doc.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
